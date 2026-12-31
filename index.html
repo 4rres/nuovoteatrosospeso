@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>NTS — Nuovo Teatro Sospeso | Teatro e Performance a Napoli</title>
+  <meta name="description" content="NTS (Nuovo Teatro Sospeso) è un collettivo teatrale nato a Napoli. Spettacoli in appartamenti, parchi, bar e teatri: il teatro che coinvolge tutti.">
+  <meta name="keywords" content="NTS, Nuovo Teatro Sospeso, teatro Napoli, performance, teatro immersivo, collettivo culturale, spettacoli Napoli, teatro partecipativo, Eduardo De Filippo, Bella Mbriana, teatro contemporaneo Napoli">
+
+  <link rel="canonical" href="https://nuovoteatrosospeso.studio/">
+  <link rel="icon" href="assets/images/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://nuovoteatrosospeso.studio/">
+  <meta property="og:title" content="NTS — Nuovo Teatro Sospeso | Teatro e Performance a Napoli">
+  <meta property="og:description" content="Collettivo teatrale nato a Napoli. Spettacoli in appartamenti, parchi, bar e teatri: il teatro che coinvolge tutti.">
+  <meta property="og:image" content="https://nuovoteatrosospeso.studio/assets/images/og-nts.jpg">
+  <meta property="og:site_name" content="NTS — Nuovo Teatro Sospeso">
+  <meta property="og:locale" content="it_IT">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="NTS — Nuovo Teatro Sospeso | Teatro e Performance a Napoli">
+  <meta name="twitter:description" content="Collettivo teatrale nato a Napoli. Spettacoli in appartamenti, parchi, bar e teatri: il teatro che coinvolge tutti.">
+  <meta name="twitter:image" content="https://nuovoteatrosospeso.studio/assets/images/og-nts.jpg">
+
+  <!-- Safari/Chrome mobile status bar -->
+  <meta name="theme-color" content="#080808">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Dati strutturati JSON-LD -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "PerformingGroup",
+    "name": "NTS — Nuovo Teatro Sospeso",
+    "alternateName": "NTS",
+    "url": "https://nuovoteatrosospeso.studio",
+    "logo": "https://nuovoteatrosospeso.studio/assets/images/logo-nts-white.png",
+    "image": "https://nuovoteatrosospeso.studio/assets/images/og-nts.jpg",
+    "description": "NTS (Nuovo Teatro Sospeso) è un collettivo teatrale nato a Napoli. Spettacoli in appartamenti, parchi, bar e teatri.",
+    "foundingDate": "2022",
+    "foundingLocation": {
+      "@type": "Place",
+      "name": "Napoli",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Napoli",
+        "addressCountry": "IT"
+      }
+    },
+    "genre": ["Teatro immersivo", "Performance", "Teatro partecipativo", "Teatro contemporaneo"]
+  }
+  </script>
+</head>
+<body>
+
+  <!-- ===== NAVBAR ===== -->
+  <nav class="navbar" id="navbar" aria-label="Navigazione principale">
+    <a href="#hero" class="navbar__logo" aria-label="NTS — Nuovo Teatro Sospeso, torna in cima">
+      <img src="assets/images/logo-nts-white.png" alt="NTS — Nuovo Teatro Sospeso" width="1020" height="501" fetchpriority="high" decoding="async">
+    </a>
+    <button
+      type="button"
+      class="navbar__hamburger"
+      id="hamburger"
+      aria-label="Apri menu di navigazione"
+      aria-expanded="false"
+      aria-controls="navLinks"
+    >
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <div class="navbar__links" id="navLinks">
+      <a href="#progetti">Progetti</a>
+      <a href="#chi-siamo">Chi siamo</a>
+      <a href="#contatti">Contatti</a>
+    </div>
+  </nav>
+
+  <!-- ===== HERO ===== -->
+  <header class="hero" id="hero">
+    <h1 class="hero__slogan">
+      <span class="hero__line">IL TEATRO CHE</span>
+      <span class="hero__line">COINVOLGE TUTTI.</span>
+    </h1>
+    <a href="#progetti" class="hero__cta">I nostri progetti <span aria-hidden="true">&#8595;</span></a>
+    <div class="hero__watermark" aria-hidden="true">
+      <img src="assets/images/logo-nts-mark-white.png" alt="" width="923" height="405" decoding="async">
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== PROGETTI ===== -->
+    <section class="progetti" id="progetti" aria-label="I nostri progetti teatrali">
+      <div class="progetti__sidebar">
+        <div class="progetti__header">
+          <h2 class="progetti__title">Progetti</h2>
+          <p class="progetti__subtitle">NTS — Nuovo Teatro Sospeso</p>
+        </div>
+        <div class="progetti__list" id="progettiList" role="tablist" aria-label="Lista progetti">
+          <button type="button" class="progetti__item active" data-index="0" role="tab" aria-selected="true" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Eduardo e Noi</span>
+            <span class="progetti__item-date">2026</span>
+          </button>
+          <button type="button" class="progetti__item" data-index="1" role="tab" aria-selected="false" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Tutte le Cose Più Belle</span>
+            <span class="progetti__item-date">2025</span>
+          </button>
+          <button type="button" class="progetti__item" data-index="2" role="tab" aria-selected="false" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Leggende Napoletane</span>
+            <span class="progetti__item-date">2025</span>
+          </button>
+          <button type="button" class="progetti__item" data-index="3" role="tab" aria-selected="false" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Frammenti d'Amore</span>
+            <span class="progetti__item-date">2025</span>
+          </button>
+          <button type="button" class="progetti__item" data-index="4" role="tab" aria-selected="false" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Bella 'Mbriana</span>
+            <span class="progetti__item-date">2024</span>
+          </button>
+          <button type="button" class="progetti__item" data-index="5" role="tab" aria-selected="false" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Amore e altri Racconti</span>
+            <span class="progetti__item-date">2024</span>
+          </button>
+          <button type="button" class="progetti__item" data-index="6" role="tab" aria-selected="false" aria-controls="progettiDetail">
+            <span class="progetti__item-title">Amore Molesto</span>
+            <span class="progetti__item-date">2023</span>
+          </button>
+        </div>
+      </div>
+
+      <div class="progetti__detail" id="progettiDetail" role="tabpanel" aria-label="Dettaglio progetto">
+        <!-- Popolato da JS -->
+      </div>
+    </section>
+
+    <!-- ===== CHI SIAMO ===== -->
+    <section class="chi-siamo" id="chi-siamo" aria-label="Chi siamo">
+      <div class="chi-siamo__rule" aria-hidden="true"></div>
+      <h2 class="chi-siamo__title reveal">Chi siamo</h2>
+      <div class="chi-siamo__text">
+        <p class="reveal reveal-delay-1">NTS (Nuovo Teatro Sospeso) nasce a Napoli nel 2022. Portiamo il teatro fuori dai posti soliti: negli appartamenti, nei bar, nei parchi, ovunque possa succedere qualcosa tra chi recita e chi guarda.</p>
+        <p class="reveal reveal-delay-2">Ogni spettacolo cerca un modo concreto per coinvolgere chi entra in sala, usando il testo, lo spazio o un gesto condiviso. Chi viene a vederci fa parte della scena tanto quanto gli attori.</p>
+        <p class="reveal reveal-delay-3">Lavoriamo su drammaturgie originali, classici riletti e percorsi interattivi. Ci interessa costruire posti vivi, vicini, dove il teatro torni a essere un'occasione d'incontro.</p>
+      </div>
+    </section>
+
+    <!-- ===== CONTATTI ===== -->
+    <section class="contatti" id="contatti" aria-label="Contattaci">
+      <h2 class="contatti__title reveal">Contatti</h2>
+      <p class="contatti__intro reveal reveal-delay-1">Per informazioni, collaborazioni o prenotazioni, scrivici.</p>
+      <!-- Formspree attuale condiviso: sostituisci l'endpoint action se crei un form dedicato NTS -->
+      <form class="contatti__form reveal reveal-delay-2" action="https://formspree.io/f/xkoqbgee" method="POST">
+        <div class="contatti__field">
+          <label for="nome">Nome</label>
+          <input type="text" id="nome" name="nome" placeholder="Il tuo nome" autocomplete="name" required>
+        </div>
+        <div class="contatti__field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="nome@esempio.it" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" required>
+        </div>
+        <div class="contatti__field">
+          <label for="messaggio">Messaggio</label>
+          <textarea id="messaggio" name="messaggio" placeholder="Scrivi qui il tuo messaggio" required></textarea>
+        </div>
+        <button type="submit">Invia</button>
+      </form>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <a href="#hero" class="footer__logo" aria-label="NTS — Nuovo Teatro Sospeso, torna in cima">
+      <img src="assets/images/logo-nts-white.png" alt="NTS — Nuovo Teatro Sospeso" width="1020" height="501" decoding="async">
+    </a>
+    <nav class="footer__nav" aria-label="Navigazione footer">
+      <a href="#progetti">Progetti</a>
+      <a href="#chi-siamo">Chi siamo</a>
+      <a href="#contatti">Contatti</a>
+      <!-- Aggiungi qui il link Instagram di NTS appena pronto, es: <a href="https://www.instagram.com/..." target="_blank" rel="noopener">Instagram</a> -->
+    </nav>
+    <p class="footer__copy">&copy; 2026 NTS — Nuovo Teatro Sospeso. Tutti i diritti riservati.</p>
+  </footer>
+
+  <!-- ===== LIGHTBOX NATIVO ===== -->
+  <dialog id="lightbox" class="lightbox" closedby="any" aria-label="Galleria media progetto">
+    <button type="button" class="lightbox__close" aria-label="Chiudi galleria">&times;</button>
+    <button type="button" class="lightbox__btn lightbox__btn--prev" aria-label="Elemento precedente">&#8592;</button>
+    <div class="lightbox__stage"></div>
+    <button type="button" class="lightbox__btn lightbox__btn--next" aria-label="Elemento successivo">&#8594;</button>
+    <span class="lightbox__counter" aria-live="polite"></span>
+  </dialog>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
