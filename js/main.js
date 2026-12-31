@@ -568,6 +568,53 @@ function initYearCounters() {
   observer.observe(list);
 }
 
+// ===== COPY EMAIL =====
+function initCopyEmail() {
+  const btn = document.getElementById('copyEmail');
+  const feedback = document.getElementById('copyFeedback');
+  if (!btn || !feedback) return;
+
+  let resetTimer = null;
+  const email = btn.dataset.email || 'teatro.nts@gmail.com';
+
+  btn.addEventListener('click', async () => {
+    let copied = false;
+    try {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(email);
+        copied = true;
+      }
+    } catch (_) {
+      copied = false;
+    }
+
+    if (!copied) {
+      const ta = document.createElement('textarea');
+      ta.value = email;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        copied = document.execCommand('copy');
+      } catch (_) {
+        copied = false;
+      }
+      document.body.removeChild(ta);
+    }
+
+    feedback.textContent = copied ? 'Email copiata' : email;
+    btn.classList.add('copied');
+
+    clearTimeout(resetTimer);
+    resetTimer = setTimeout(() => {
+      feedback.textContent = '';
+      btn.classList.remove('copied');
+    }, 2200);
+  });
+}
+
 // ===== INIT =====
 document.addEventListener('DOMContentLoaded', () => {
   initNavbar();
@@ -577,4 +624,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initParallax();
   initBlobCursor();
   initYearCounters();
+  initCopyEmail();
 });

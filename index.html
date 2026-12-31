@@ -41,6 +41,7 @@
     "name": "NTS — Nuovo Teatro Sospeso",
     "alternateName": "NTS",
     "url": "https://nuovoteatrosospeso.studio",
+    "email": "teatro.nts@gmail.com",
     "logo": "https://nuovoteatrosospeso.studio/assets/images/logo-nts-white.png",
     "image": "https://nuovoteatrosospeso.studio/assets/images/og-nts.jpg",
     "description": "NTS (Nuovo Teatro Sospeso) è un collettivo teatrale nato a Napoli. Spettacoli in appartamenti, parchi, bar e teatri.",
@@ -156,22 +157,12 @@
     <section class="contatti" id="contatti" aria-label="Contattaci">
       <h2 class="contatti__title reveal">Contatti</h2>
       <p class="contatti__intro reveal reveal-delay-1">Per informazioni, collaborazioni o prenotazioni, scrivici.</p>
-      <!-- Formspree attuale condiviso: sostituisci l'endpoint action se crei un form dedicato NTS -->
-      <form class="contatti__form reveal reveal-delay-2" action="https://formspree.io/f/xkoqbgee" method="POST">
-        <div class="contatti__field">
-          <label for="nome">Nome</label>
-          <input type="text" id="nome" name="nome" placeholder="Il tuo nome" autocomplete="name" required>
-        </div>
-        <div class="contatti__field">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" placeholder="nome@esempio.it" autocomplete="email" autocorrect="off" autocapitalize="none" spellcheck="false" required>
-        </div>
-        <div class="contatti__field">
-          <label for="messaggio">Messaggio</label>
-          <textarea id="messaggio" name="messaggio" placeholder="Scrivi qui il tuo messaggio" required></textarea>
-        </div>
-        <button type="submit">Invia</button>
-      </form>
+      <a href="mailto:teatro.nts@gmail.com" class="contatti__email reveal reveal-delay-2">teatro.nts@gmail.com</a>
+      <div class="contatti__actions reveal reveal-delay-3">
+        <a href="mailto:teatro.nts@gmail.com" class="contatti__btn contatti__btn--primary">Scrivi una mail</a>
+        <button type="button" class="contatti__btn contatti__btn--secondary" id="copyEmail" data-email="teatro.nts@gmail.com">Copia email</button>
+      </div>
+      <p class="contatti__feedback" id="copyFeedback" role="status" aria-live="polite"></p>
     </section>
   </main>
 

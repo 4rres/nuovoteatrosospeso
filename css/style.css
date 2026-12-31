@@ -1010,91 +1010,87 @@ dialog::backdrop {
   font-family: var(--font-body);
   font-size: 1.08rem;
   color: var(--nts-muted-light);
-  margin-bottom: 2.5rem;
+  margin-bottom: 2rem;
   max-width: 500px;
 }
 
-.contatti__form {
-  display: flex;
-  flex-direction: column;
-  gap: 1.35rem;
-  width: 100%;
-  max-width: 500px;
-  text-align: left;
-}
-
-.contatti__field {
-  display: flex;
-  flex-direction: column;
-  gap: 0.45rem;
-}
-
-.contatti__field label {
+.contatti__email {
   font-family: var(--font-display);
-  font-size: 0.75rem;
-  font-weight: 600;
-  letter-spacing: 0.12em;
-  text-transform: uppercase;
+  font-size: clamp(1.35rem, 3.2vw, 2.2rem);
+  font-weight: 500;
+  letter-spacing: -0.01em;
   color: var(--nts-ink);
+  border-bottom: 1px solid rgba(10, 10, 10, 0.28);
+  padding-bottom: 0.2rem;
+  margin-bottom: 2.25rem;
+  word-break: break-word;
+  transition: border-color 0.2s ease, opacity 0.2s ease;
 }
 
-.contatti__form input,
-.contatti__form textarea {
-  font: inherit;
-  font-size: max(1rem, 1em);
-  line-height: 1.5;
-  padding: 0.85rem 1rem;
-  min-height: 48px;
-  border: 1px solid rgba(10, 10, 10, 0.28);
-  border-radius: 2px;
-  background-color: #FFFFFF;
-  color: var(--nts-ink);
-  transition: border-color 0.2s ease;
+.contatti__email:hover {
+  border-bottom-color: var(--nts-ink);
+  opacity: 0.8;
 }
 
-.contatti__form input::placeholder,
-.contatti__form textarea::placeholder {
-  color: var(--nts-muted-light);
-  opacity: 0.65;
+.contatti__actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.9rem;
 }
 
-.contatti__form input:focus,
-.contatti__form textarea:focus {
-  border-color: var(--nts-ink);
-}
-
-.contatti__form input:user-invalid,
-.contatti__form textarea:user-invalid {
-  border-color: var(--nts-error);
-}
-
-.contatti__form textarea {
-  min-height: 150px;
-  resize: vertical;
-}
-
-.contatti__form button[type="submit"] {
+.contatti__btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
   font-family: var(--font-display);
-  font-size: 0.88rem;
+  font-size: 0.85rem;
   font-weight: 600;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  padding: 0.95rem 2.25rem;
+  padding: 0.95rem 2rem;
   min-height: 48px;
-  background-color: var(--nts-ink);
-  color: var(--nts-white);
   border-radius: 2px;
   cursor: pointer;
-  align-self: flex-start;
-  transition: background-color 0.2s ease, transform 0.15s ease;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
 }
 
-.contatti__form button[type="submit"]:hover {
+.contatti__btn--primary {
+  background-color: var(--nts-ink);
+  color: var(--nts-white);
+  border: 1px solid var(--nts-ink);
+}
+
+.contatti__btn--primary:hover {
   background-color: #262626;
+  border-color: #262626;
 }
 
-.contatti__form button[type="submit"]:active {
+.contatti__btn--secondary {
+  background-color: transparent;
+  color: var(--nts-ink);
+  border: 1px solid var(--nts-ink);
+}
+
+.contatti__btn--secondary:hover,
+.contatti__btn--secondary.copied {
+  background-color: var(--nts-ink);
+  color: var(--nts-white);
+}
+
+.contatti__btn:active {
   transform: translateY(1px);
+}
+
+.contatti__feedback {
+  font-family: var(--font-display);
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--nts-muted-light);
+  min-height: 1.5rem;
+  margin-top: 1.25rem;
 }
 
 /* ===== FOOTER ===== */
